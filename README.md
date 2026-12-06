@@ -14,8 +14,8 @@ adb install -r -g android.wdio.native.app.v2.2.0.apk
 Set your device in `wdio.conf.js`:
 
 ```js
-'appium:deviceName': 'CPH2707',   // your device model
-'appium:udid': 'dea637c1',        // from `adb devices`
+'appium:deviceName': '<device Model>',   // your device model
+'appium:udid': '<adb of your device>',        // from `adb devices`
 ```
 
 ## Run
