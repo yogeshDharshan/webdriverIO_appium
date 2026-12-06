@@ -51,6 +51,8 @@ export const config = {
             disableWebdriverScreenshotsReporting: false
         }]
     ],
+    // Default wait for every waitFor* command, including BasePage.waitForDisplayed.
+    // Change the wait length here, not in the page objects.
     waitforTimeout: 20000,
 
     mochaOpts: {

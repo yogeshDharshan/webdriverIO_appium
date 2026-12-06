@@ -6,11 +6,13 @@
  */
 export default class BasePage {
 
-    // Waits until an element is visible. Use it before tapping, typing or asserting.
-    async waitForDisplayed (element, timeout = 20000) {
+    /**
+     * Waits until an element is visible. Use it before tapping, typing or asserting.
+     * The wait length comes from `waitforTimeout` in wdio.conf.js.
+     */
+    async waitForDisplayed (element) {
         await element.waitForDisplayed({
-            timeout,
-            timeoutMsg: `Element was not displayed after ${timeout} ms`
+            timeoutMsg: `Element was not displayed after ${browser.options.waitforTimeout} ms`
         });
         return element;
     }
