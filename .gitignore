@@ -1,0 +1,10 @@
+# dependencies
+node_modules/
+
+# test output
+allure-results/
+allure-report/
+*.log
+
+# local files
+.DS_Store
